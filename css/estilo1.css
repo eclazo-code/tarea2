@@ -1,0 +1,31 @@
+*{
+    margin: 7px;
+    padding: 10px;
+    border: 0px;
+
+}
+body{
+  background-color: aquamarine;
+  padding: 2px;
+}
+header{
+    background-color: bisque;
+    width: auto;
+    height: 50px;
+    
+}
+nav{
+    background-color: coral;
+}
+section{
+    background-color: cornflowerblue;
+   
+    width: auto ;
+    height: 100px;
+}
+aside{
+    background-color: darkgoldenrod;
+}
+footer{
+    background-color: aqua;
+}
